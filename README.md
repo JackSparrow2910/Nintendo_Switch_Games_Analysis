@@ -25,7 +25,7 @@ If a row has 2 NULL values among the scores, they are replaced with the value of
 
 The program adds a new column showing the average score for each game. It also displays statistical values (mean, median, mode, variance, and standard deviation).<br>
 <img width="318" height="173" alt="Image" src="https://github.com/user-attachments/assets/d77fd033-26f4-451a-b4db-a3c884b3bfc3" /><br>
-The program creates a histogram showing the best game of each year (X-axis: Year, Y-axis: Score).
+The program creates a bar chart showing the best game of each year (X-axis: Year, Y-axis: Score).
 <img width="4000" height="4000" alt="Image" src="https://github.com/user-attachments/assets/eeed78e8-86c4-416e-b9c4-b52ba84eeac8" /><br>
 It also creates a pie chart showing how many Nintendo Switch games were developed by Nintendo.
 <img width="640" height="480" alt="Image" src="https://github.com/user-attachments/assets/e1528258-b4f9-4044-892c-a19ba494a2c7" /><br>
